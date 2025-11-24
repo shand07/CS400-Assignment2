@@ -1,0 +1,33 @@
+
+/* SEA2 supplemental styles */
+:root { --max: 1000px; }
+* { box-sizing: border-box; }
+.container { width: min(95%, var(--max)); margin: 0 auto; }
+.site-header { position: sticky; top: 0; backdrop-filter: blur(6px); padding: 12px 0; border-bottom: 1px solid rgba(255,255,255,.08); z-index: 50; }
+.site-header .logo { font-weight: 700; text-decoration: none; margin-right: 1rem; }
+.nav a { margin: 0 .5rem; text-decoration: none; opacity: .9; }
+.site-footer { border-top: 1px solid rgba(255,255,255,.08); padding: 24px 0; margin-top: 48px; }
+.main { padding: 28px 0; }
+.breadcrumb { font-size: .9rem; opacity: .8; margin-bottom: 12px; }
+.page-title { margin: 0 0 12px; }
+.subtitle { margin: 0 0 24px; opacity: .9; }
+.grid { display: grid; gap: 16px; }
+.grid.cards { grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
+.card { padding: 16px; border: 1px solid rgba(127,127,127,.25); border-radius: 16px; background: rgba(0,0,0,.05); }
+.card h3 { margin-top: 0; }
+.meta { font-size: .9rem; opacity: .8; }
+.list { line-height: 1.7; }
+.badge { display: inline-block; font-size: .8rem; padding: .2rem .5rem; border-radius: 999px; border: 1px solid rgba(127,127,127,.3); }
+.bold { font-weight: 700; }
+.table { width: 100%; border-collapse: collapse; }
+.table th, .table td { border-bottom: 1px solid rgba(127,127,127,.25); padding: 10px; text-align: left; vertical-align: top; }
+.table th { opacity: .9; }
+
+/* --- Link color override (SEA2) --- */
+a,
+a:visited,
+a:hover,
+a:active {
+  color: #ffffff !important;
+  text-decoration: none; /* remove underline; delete this line if you want underlines */
+}

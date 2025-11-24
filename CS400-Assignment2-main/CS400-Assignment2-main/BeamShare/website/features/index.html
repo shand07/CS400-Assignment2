@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Feature List (Prioritized)</title>
+  <link rel="stylesheet" href="../css/styles.css" />
+  <link rel="stylesheet" href="../sea2/sea2.css" />
+</head>
+<body>
+  <header class="site-header">
+  <div class="container nav">
+    <div class="brand">BeamShare</div>
+    <nav>
+  <a href="../index.html#features">Features</a>
+  <a href="../index.html#vision">Vision</a>
+  <a href="../index.html#team">Team</a>
+  <a href="../index.html#video">Video</a>
+
+  <a href="../interviews/index.html">Interviews</a>
+  <a href="../personas/index.html">Personas</a>
+  <a href="../scenarios/index.html">Scenarios</a>
+  <a href="../user_stories/index.html">User Stories</a>
+  <a href="../features/index.html">Features</a>
+  <a href="../design_artifacts.html">Design</a>
+</nav>
+  </div>
+</header>
+  <main class="main container">
+    
+<h1 class="page-title">Feature List</h1>
+<table class="table">
+  <thead>
+    <tr><th style="width: 50%">Feature</th><th>Rationale</th><th>Dependencies</th></tr>
+  </thead>
+  <tbody>
+    <tr><td class="bold"><strong>File upload & storage</strong></td><td>Core action enabling all sharing capabilities.</td><td>Auth, storage service</td></tr>
+    <tr><td class="bold"><strong>Shareable links</strong></td><td>Allows distribution without accounts.</td><td>File upload</td></tr>
+    <tr><td class="bold"><strong>Link expiry & permissions</strong></td><td>Basic access control for MVP.</td><td>Shareable links, auth</td></tr>
+    <tr><td>Version history</td><td>Recover previous states, reduce errors.</td><td>File upload</td></tr>
+    <tr><td>Tagging & search</td><td>Faster retrieval for many files.</td><td>Upload, metadata</td></tr>
+    <tr><td>Request files (client inbox)</td><td>Streamlines intake from external users.</td><td>Auth, notifications</td></tr>
+    <tr><td>Notifications</td><td>Timely follow-up when files change.</td><td>Auth, mail service</td></tr>
+    <tr><td>Analytics dashboard</td><td>Insights into views/downloads.</td><td>Events tracking</td></tr>
+  </tbody>
+</table>
+<p class="meta">Based on your interviews and scenarios; adjust text and priorities.</p>
+
+  </main>
+  <footer class="site-footer">
+  <div class="container">
+    <p>CS400 • SEA1 • Fall 2025</p>
+    <p>Last updated: <span id="last-updated"></span></p>
+  </div>
+</footer>
+  
+  <script src="../js/main.js" defer></script>
+  <script src="../sea2/sea2.js" defer></script>
+
+</body>
+</html>
